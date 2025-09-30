@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="../css/estilo.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Luis Fernando Ochoategui Chavez">
+    <meta name="description" content="Portafolio personal de Luis Fernando Ochoategui Chavez, estudiante universitario, proyectos académicos y laborales.">
+    <meta name="keywords" content="Luis Fernando, Portafolio, UTL, Desarrollo, Programación, Proyectos">
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="shortcut icon" href="../imagenes/favicon/favicon.ico" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Portafolio Luis Fernando</title>
+</head>
+<body>
+    <!-- Header -->
+    <header id="home" class="contenido">
+        <section id="logo">
+            <h1>Mi Portafolio</h1>
+            <span>Bienvenido a mi sitio personal</span>
+        </section>
+        <nav>
+            <a href="#sobremi">Sobre mí</a>
+            <a href="#academico">Académico</a>
+            <a href="#laboral">Laboral</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- Sección Sobre mí -->
+    <section id="sobremi" class="contenido">
+        <h1>Sobre mí</h1>
+
+        <div class="perfil">
+            <!-- FOTO -->
+            <img src="../imagenes/Yo.jpg" alt="Foto de Luis Fernando" class="mi-foto">
+
+            <!-- TEXTO -->
+            <div class="info">
+                <p>Hola, soy <strong>Luis Fernando Ochoategui Chavez</strong>, tengo 24 años y actualmente curso la universidad. 
+                Me gustan los videojuegos, escuchar música, caminar y pasar tiempo con mi esposa. 
+                Me considero una persona honesta, amable, leal y bondadosa.</p>
+
+                <!-- ICONOS -->
+                <div class="iconos">
+                    <span class="material-symbols-outlined">key</span>
+                    <span class="material-symbols-outlined">add_task</span>
+                    <span class="material-symbols-outlined">heart_plus</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Audio -->
+        <audio controls>
+            <source src="../media/Tom Petty - Love Is A Long Road (Audio).mp3" type="audio/mpeg">
+            Tu navegador no soporta audio.
+        </audio>
+    </section>
+
+    <!-- Sección Académico -->
+    <section id="academico" class="contenido">
+        <h1>Formación Académica</h1>
+        <p>Actualmente curso mis estudios universitarios, donde he adquirido conocimientos sólidos en distintas áreas que me permiten crecer tanto en lo personal como en lo profesional. A lo largo de mi formación he desarrollado habilidades en el uso de herramientas tecnológicas, resolución de problemas y trabajo en equipo, siempre buscando aprender más y superarme cada día.</p>
+
+        <!-- Video -->
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/jfKfPfyJRdk" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+    </section>
+
+    <!-- Sección Laboral -->
+    <section id="laboral" class="contenido">
+        <h1>Experiencia Laboral</h1>
+        <p>A lo largo de mi vida laboral he tenido la oportunidad de desempeñarme en diferentes áreas que me han permitido crecer tanto personal como profesionalmente. Durante cuatro años trabajé en una gasolinera Gulf, donde aprendí la importancia de la responsabilidad, la disciplina y la atención al cliente. Posteriormente, colaboré durante un año en Mercado Libre, experiencia que me acercó al mundo digital y me permitió desarrollar habilidades en logística, ventas en línea y adaptación a nuevas formas de trabajo. Más recientemente, estuve tres meses en una casa de empeño, donde fortalecí mi capacidad de trato directo con las personas, la valoración de artículos y el manejo de operaciones diarias.
+
+Gracias a estas experiencias, he adquirido una visión amplia y versátil del trabajo, desarrollando cualidades como compromiso, adaptabilidad y buen desempeño en equipo.</p>
+    </section>
+
+    <!-- Formulario de Contacto -->
+    <section id="contacto" class="contenido">
+        <h1>Contacto</h1>
+        <form>
+            <label for="nombre">Nombre:</label><br>
+            <input type="text" id="nombre" name="nombre" required><br><br>
+
+            <label for="correo">Correo:</label><br>
+            <input type="email" id="correo" name="correo" required><br><br>
+
+            <label for="mensaje">Mensaje:</label><br>
+            <textarea id="mensaje" name="mensaje" rows="4" required></textarea><br><br>
+
+            <input type="submit" value="Enviar">
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="contenido">
+        <div>
+            <section id="redes">
+                <a href="#home">Inicio</a>
+                <a href="#sobremi">Sobre mí</a>
+                <a href="#contacto">Contacto</a>
+            </section>
+            <section id="opciones">
+                <p>&copy; 2025 Luis Fernando Ochoategui Chavez</p>
+            </section>
+        </div>
+    </footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>
